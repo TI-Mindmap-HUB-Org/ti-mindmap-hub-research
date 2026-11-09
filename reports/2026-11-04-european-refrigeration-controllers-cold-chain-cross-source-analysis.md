@@ -1,6 +1,7 @@
 ---
 title: "Threat Intelligence Report: European Refrigeration Controllers & Cold-Chain Sabotage Campaign"
-date: "2026-11-04"
+date: "2026-11-09"
+updated: "2026-11-09"
 severity: "CRITICAL"
 classification: "TLP:WHITE"
 description: "Cross-source analysis of cyberattacks targeting internet-exposed Danfoss, Copeland, and Dixell refrigeration controllers across European supermarkets, food distribution networks, cold-chain facilities, and U.S. military commissaries."
@@ -20,14 +21,14 @@ tags:
   - cve-2025-41451
   - cve-2025-41452
   - critical-infrastructure
-sources_count: 11
+sources_count: 15
 author: "TI Mindmap HUB"
 ---
 
 # 🛡️ Threat Intelligence Report: European Refrigeration Controllers & Cold-Chain Sabotage Campaign
 
-> **Report Date:** 2026-11-04  
-> **Period Covered:** August 2026 – November 3, 2026  
+> **Report Date:** 2026-11-09 (updated; first published 2026-11-04)  
+> **Period Covered:** August 2026 – November 8, 2026  
 > **Classification:** TLP:WHITE  
 > **Severity:** CRITICAL  
 > **Platform:** TI Mindmap HUB — [ti-mindmap-hub.com](https://ti-mindmap-hub.com)
@@ -36,7 +37,7 @@ author: "TI Mindmap HUB"
 
 ## 1. Reports Summary Table
 
-The following table lists all 11 TI Mindmap HUB reports analyzed for this cross-source assessment, covering national CERT alerts (CERT-FR, CSIRT-ITA/ACN), vendor security advisories (Copeland/Dixell), OT vulnerability & AI-exploitation research (Claroty Team82), internet exposure telemetry (Censys ARC), and threat intelligence assessments (SentinelOne SentinelLABS, BlackFog, Recorded Future / The Record, Nextgov/FCW).
+The following table lists all 15 TI Mindmap HUB reports analyzed for this cross-source assessment, covering national CERT alerts (CERT-FR, CSIRT-ITA/ACN), vendor security advisories (Copeland/Dixell), OT vulnerability & AI-exploitation research (Claroty Team82), internet exposure telemetry (Censys ARC, Unit 42 Cortex Xpanse), and threat intelligence assessments (SentinelOne SentinelLABS, Palo Alto Networks Unit 42, BlackFog, Recorded Future / The Record, Nextgov/FCW, Aviatrix). Rows #12–#14 (🆕) were added in the 2026-11-07 update and row #15 (🆕) in the 2026-11-09 update; all were published after the original 2026-11-04 edition.
 
 | # | Title | Publication / Update Date | Source | Platform Link |
 |---|-------|---------------------------|--------|---------------|
@@ -44,17 +45,40 @@ The following table lists all 11 TI Mindmap HUB reports analyzed for this cross-
 | 2 | Security Incident Targeting Remote Controllers of Refrigeration Facilities (`CERTFR-2026-ALE-012`) | 2026-10-12 (updated 2026-10-16) | cert.cyber.gouv.fr (CERT-FR / ANSSI) | [View Report](https://ti-mindmap-hub.com/report/657b6de9-2240-495a-8c27-04bb7867be73) |
 | 3 | Urgent Verification and Mitigation Measures for Food Distribution Operators and the Cold Chain (`BL01/261013/CSIRT-ITA`) | 2026-10-13 (republished 2026-11-03) | www.acn.gov.it (CSIRT Italia / ACN) | [View Report](https://ti-mindmap-hub.com/report/d8757e59-26c7-4829-a158-2a7e621a9d25) |
 | 4 | Second wave of suspected cyberattacks hits supermarket freezers across Europe | 2026-11-03 | therecord.media | [View Report](https://ti-mindmap-hub.com/report/41a098cb-a091-4c18-8432-21d39d9b1f56) |
-| 5 | Frostbitten in France: A Danfoss StoreView Internet Exposure Report | 2026-10-15 (ingested 2026-11-03) | censys.com | [View Report](https://ti-mindmap-hub.com/report/6e1481ba-1abb-4ead-996c-2edc86204c02) |
+| 5 | Frostbitten in France: A Danfoss StoreView Internet Exposure Report | mid-October 2026 (data to 2026-10-14; ingested 2026-11-03) | censys.com | [View Report](https://ti-mindmap-hub.com/report/6e1481ba-1abb-4ead-996c-2edc86204c02) |
 | 6 | European refrigerator controller redux: A new wave of refrigeration attacks | 2026-11-03 | censys.com | [View Report](https://ti-mindmap-hub.com/report/3169c7e6-f808-4230-9e13-7bbc2b41ecdd) |
 | 7 | Officials suspect Iran in series of cyberattacks on military base freezers | 2026-10-29 (ingested 2026-11-03) | www.nextgov.com | [View Report](https://ti-mindmap-hub.com/report/ddc7aea0-f90e-48c2-b4d7-6e604d9145aa) |
 | 8 | Defrost and Disrupt \| An Assessment of Europe’s Refrigeration Attacks | 2026-11-03 | www.sentinelone.com (SentinelLABS) | [View Report](https://ti-mindmap-hub.com/report/a601037c-2fb5-4096-b306-4a692af2677b) |
 | 9 | Firmware to Root in 30 Minutes: How AI is Changing Threat Intelligence | 2026-10-13 (ingested 2026-11-03) | claroty.com (Team82) | [View Report](https://ti-mindmap-hub.com/report/85b68a19-c3d0-46ae-9835-6a0fa35af837) |
 | 10 | Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers | 2026-08-09 (ingested 2026-11-03) | claroty.com (Team82) | [View Report](https://ti-mindmap-hub.com/report/72d34263-1eda-48b2-b409-ad6bca2a3083) |
 | 11 | European Supermarket Cyberattacks: Hackers Target Freezers | 2026-11-03 | www.blackfog.com | [View Report](https://ti-mindmap-hub.com/report/4d009c0c-ba49-4996-a41d-df0a47d6130d) |
+| 12 🆕 | European Refrigeration Controller Exposure: A Second Attack Wave | 2026-11-07 | censys.com | [View Report](https://ti-mindmap-hub.com/report/5afbe45b-45af-4e51-83f5-4366e44f11a9) |
+| 13 🆕 | Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration System | 2026-11-07 | unit42.paloaltonetworks.com | [View Report](https://ti-mindmap-hub.com/report/c637aff5-b04f-4bef-a48c-a4984564d286) |
+| 14 🆕 | The French Supermarket Attack Is Another Wake-Up Call for Every Critical Industry | 2026-11-07 | www.paloaltonetworks.com | [View Report](https://ti-mindmap-hub.com/report/24311b13-709f-4e33-8351-a5b01321a53b) |
+| 15 🆕 | Week 45 2026 Threat Roundup: OT Refrigeration Disruptions, AD CS Domain Hijacking, and the Limits of Password-Based Recovery | 2026-11-08 | aviatrix.ai | [View Report](https://ti-mindmap-hub.com/report/8fe1b04c-7983-41de-a6aa-44ea2e16c3a1) |
 
 ---
 
 ## 2. Executive Summary
+
+### 2.0a 🆕 Update Highlights (2026-11-09)
+
+A new report ingested on 2026-11-08 (Aviatrix, #15 — a weekly roundup, i.e. a secondary source) was added; the 2026-11-09 TI Mindmap HUB weekly briefing does not cover this topic and no other new relevant articles were found. It reinforces the credential-abuse hypothesis and adds a healthcare angle:
+
+- **No new vulnerability required:** Aviatrix states a "hacktivist campaign" compromised exposed Danfoss and Copeland/Dixell interfaces **protected by weak or default credentials** (MITRE `T1078.001` Default Accounts), with setpoints raised up to 50°C across Belgium, Estonia, Ireland, Luxembourg, the Netherlands, and Sweden; exposure of admin interfaces, weak authentication, insecure remote maintenance, and insufficient IT/OT segmentation formed the attack path. This is consistent with ANSSI's assessment for France and weighs against the CVE chain (`CVE-2025-41450/41451`) as the main driver — though no source has confirmed the entry method for Wave 2.
+- **Healthcare / blood supply:** The roundup says French **blood-supply operations were placed at risk** via attacks involving **Coolworld Rentals** and facilities associated with the **French Blood Establishment**. Unit 42 (#13) separately reports French authorities confirmed effects on medical facilities with no evidence of spoiled blood products at the time. Treat the Aviatrix wording as "at risk", not as confirmed product loss; the Coolworld Rentals / Blood Establishment details appear only in this source.
+- **Attribution:** Aviatrix does not name the actor and gives no technical evidence; it does not alter the unverified NoName057(16)/Z-Pentest claim reported by Unit 42.
+- **New technique mapping:** `T1078.001` (Default Accounts) and `T1565.001` (Stored Data Manipulation — setpoint changes) added to the MITRE table. The other Week 45 topics (AD CS ESC1/ESC8 hijacking, VasyGrek, cryptojacking) are unrelated to refrigeration and are not analyzed here.
+
+### 2.0 🆕 Update Highlights (2026-11-07)
+
+Three newer reports ingested on 2026-11-07 change or extend the original assessment:
+
+- **Claim of responsibility (unverified):** Unit 42 (#13) reports that on **2026-11-03** the pro-Russian hacktivist groups **NoName057(16)** and **Z-Pentest** claimed the attacks via Telegram. No technical evidence links either group to the intrusions, so attribution remains **tentative** — this upgrades the Russian-aligned hypothesis (SentinelLABS, #8) from "credible lead" to "claimed but unverified". Earlier statements that "no actor has claimed responsibility" (#4, #5, #6, #11) predate this claim.
+- **Wider Wave 2 scope and medical sector impact:** Unit 42 counts Wave 2 (Nov 1–2) as **100–115 retail locations in at least 10 additional European countries**, and French authorities confirmed effects on refrigeration at **medical facilities** (no evidence of spoiled blood products at the time of reporting).
+- **Third-party / supply-chain access path:** Palo Alto Networks (#14) reports that **one victim indicated access originated through a refrigeration equipment supplier** (MITRE `T1199` Trusted Relationship), consistent with the shared-maintainer lead already raised by SentinelLABS for Portugal and Germany. Many refrigeration systems were installed or remotely maintained by third parties and were invisible to internal security teams.
+- **Exposure telemetry:** Censys (#12) measured a **53% global decline** in exposed Danfoss StoreView + Copeland/Dixell XWEB hosts (6,695 → 3,124, Oct 9 – Nov 5), but warns that disappearance from scan data does not prove remediation. Unit 42 (#13) identified **>5,000** exposed devices from CERT-FR-named vendors, and Palo Alto (#14) cites **>4,500** management interfaces still reachable a day after the French attack. Copeland/Dixell XWEB exposure (2,420 hosts on Nov 5) is now **3× larger** than Danfoss StoreView (708).
+- **Cross-sector read-across:** Palo Alto links the incident to attacks that reportedly locked operators out of water systems in **30+ Minnesota communities** (summer 2026) and cites research that **29% of vulnerabilities are weaponized within 24 hours** of disclosure. Source #14 is vendor-authored; product-specific claims should be validated independently.
 
 ### 2.1 Overview
 
@@ -62,12 +86,12 @@ Between October and early November 2026, two major waves of cyber-physical attac
 
 By accessing remote administration interfaces during overnight and early-morning hours, attackers manipulated operational parameters, forced refrigeration cabinets and walk-in cold rooms into prolonged **defrost cycles**, suppressed temperature alarms, locked out local administrators, and drove freezer temperatures up to **50°C (122°F)**. The resulting thermal excursions caused tens of millions of euros in spoiled meat, dairy, and frozen inventory, forced store closures, triggered localized equipment fires in France, and necessitated physical hardware modifications on legacy controllers in Belgium.
 
-Cross-source correlation across all 11 TI Mindmap HUB reports reveals a systemic OT security crisis in the food distribution and cold-chain sector:
+Cross-source correlation across all 15 TI Mindmap HUB reports reveals a systemic OT security crisis in the food distribution and cold-chain sector:
 
-1. **Wave 1 — French Supermarket Sabotage (October 10–13, 2026):** Between 350 and 700 retail locations in France (including Intermarché, Carrefour, Coopérative U, Monoprix, Leclerc, and Netto) suffered overnight refrigeration sabotage. Prior to the attack on October 11, France hosted **61% (1,825 hosts)** of all internet-exposed Danfoss StoreView interfaces worldwide, with **63.5% (1,158 hosts)** running firmware older than v4.2.
+1. **Wave 1 — French Supermarket Sabotage (October 10–13, 2026):** Between 350 and 700 retail locations in France (including Intermarché, Carrefour, Coopérative U, Monoprix, Leclerc, and Netto) suffered overnight refrigeration sabotage; Palo Alto Networks reports temperatures reaching ~50°C within six hours at some sites, and French authorities confirmed effects on medical facilities. Prior to the attack on October 11, France hosted **61% (1,825 hosts)** of all internet-exposed Danfoss StoreView interfaces worldwide, with **63.5% (1,158 hosts)** running firmware older than v4.2.
 2. **Inter-Wave Reconnaissance (October 20–30, 2026):** Threat deception provider Lupovis recorded a surge of automated access attempts and default-credential spraying against Danfoss refrigeration controller sensors between October 20 and October 30, peaking on **October 26, 2026**, alongside active enumeration of controller components.
-3. **Wave 2 — Pan-European Cold-Chain Expansion (November 1–3, 2026):** Over 100 supermarkets, butcher chains, and grocery stores across at least nine European countries—**Belgium** (>50 stores), **Sweden**, **the Netherlands**, **Luxembourg**, **Ireland**, **Estonia**, **Italy**, **Portugal**, **Germany**, and anomalies under investigation in **Finland**—experienced identical overnight temperature manipulation up to 50°C. Affected chains included ICA, Coop, Delhaize, Carrefour, Spar, SuperValu, Selver, and Kesko.
-4. **Converging Vectors (Weak/Default Credentials vs. Unpatched CVEs & Shared Maintainers):** While Claroty Team82 disclosed a critical unauthenticated-to-root exploit chain in Danfoss AK-SM 800A controllers (`CVE-2025-41450` + `CVE-2025-41451`) and demonstrated that an AI coding agent could reproduce the full root exploit in **28 minutes for $6**, ANSSI Director Vincent Strubel stated that the French intrusions primarily abused **internet-exposed management interfaces, discontinued End-of-Life (EoL) hardware, and weak or factory-default credentials** (such as `Admin`/`Admin` on XWEB systems), alongside potential **shared third-party HVAC/R maintenance access** observed in Germany and Portugal.
+3. **Wave 2 — Pan-European Cold-Chain Expansion (November 1–3, 2026):** Over 100 supermarkets, butcher chains, and grocery stores (Unit 42: 100–115 locations in at least 10 additional countries)—**Belgium** (>50 stores), **Sweden**, **the Netherlands**, **Luxembourg**, **Ireland**, **Estonia**, **Italy**, **Portugal**, **Germany**, and anomalies under investigation in **Finland**—experienced identical overnight temperature manipulation up to 50°C. Affected chains included ICA, Coop, Delhaize, Carrefour, Spar, SuperValu, Selver, and Kesko.
+4. **Converging Vectors (Weak/Default Credentials vs. Unpatched CVEs & Shared Maintainers):** While Claroty Team82 disclosed a critical unauthenticated-to-root exploit chain in Danfoss AK-SM 800A controllers (`CVE-2025-41450` + `CVE-2025-41451`) and demonstrated that an AI coding agent could reproduce the full root exploit in **28 minutes for $6**, ANSSI Director Vincent Strubel stated that the French intrusions primarily abused **internet-exposed management interfaces, discontinued End-of-Life (EoL) hardware, and weak or factory-default credentials** (such as `Admin`/`Admin` on XWEB systems), alongside potential **shared third-party HVAC/R maintenance access** observed in Germany and Portugal and a victim-reported **refrigeration-supplier access path** (Palo Alto Networks, 2026-11-07). Censys (2026-11-07) still rates the `CVE-2025-41450` → `CVE-2025-41451` chain a credible mechanism, but none of the sources confirms it was used.
 
 ### 2.2 Diagram: Attack & Cold-Chain Sabotage Flow
 
@@ -125,11 +149,11 @@ Cross-source correlation across all 11 TI Mindmap HUB reports reveals a systemic
 
 ### 2.3 Attribution & Threat Actor Landscape
 
-Across all 11 analyzed reports, **no threat actor has publicly claimed responsibility** for the October–November 2026 European supermarket attacks, and European law enforcement (including the Paris Prosecutor's Office and Belgium's Federal Prosecutor) has not issued formal attribution. However, cross-source intelligence highlights three distinct investigative clusters and historical precedents:
+Across the analyzed reports, **no government or law-enforcement agency has attributed** the October–November 2026 European supermarket attacks (the Paris Prosecutor's Office and Belgium's Federal Prosecutor have not issued formal attribution). 🆕 **Update (2026-11-07):** Unit 42 (Report #13) reports that on **2026-11-03** the pro-Russian hacktivist groups **NoName057(16)** and **Z-Pentest** claimed responsibility via Telegram; the claim is **unverified** and no technical evidence ties either group to the intrusions. Reports #4, #5, #6, and #11 (published before or without reference to the claim) state that no actor had claimed responsibility. Cross-source intelligence highlights three distinct investigative clusters and historical precedents:
 
 | Cluster / Hypothesis | Suspected Actors | Target Scope | Evidence & Analytical Assessment |
 |---|---|---|---|
-| **Cluster 1: Russian-Aligned OT Hacktivists / GRU-Linked Proxies** | **CyberArmyofRussia_Reborn (CARR)**, **Z-Pentest**, **NoName057(16)** | European supermarkets & Western OT/ICS infrastructure | **SentinelLABS (Report #8)** identifies CARR, Z-Pentest, and NoName057(16) as credible leads. Z-Pentest and NoName057(16) previously claimed a joint refrigeration intrusion against a Spanish supermarket. In November 2024, the U.S. DOJ attributed an attack on a Los Angeles meat-processing facility (causing meat spoilage and an ammonia leak) to CARR. Targeting everyday civilian infrastructure in Ukraine-supporting European states aligns with Russian hybrid disruption doctrine. |
+| **Cluster 1: Russian-Aligned OT Hacktivists / GRU-Linked Proxies** | **CyberArmyofRussia_Reborn (CARR)**, **Z-Pentest**, **NoName057(16)** | European supermarkets & Western OT/ICS infrastructure | **🆕 Unit 42 (Report #13):** NoName057(16) and Z-Pentest **claimed responsibility on Telegram on 2026-11-03** (unverified; no technical evidence provided; motive tentatively ideological disruption and economic impact during the holiday shopping period). **SentinelLABS (Report #8)** identifies CARR, Z-Pentest, and NoName057(16) as credible leads. Z-Pentest and NoName057(16) previously claimed a joint refrigeration intrusion against a Spanish supermarket. In November 2024, the U.S. DOJ attributed an attack on a Los Angeles meat-processing facility (causing meat spoilage and an ammonia leak) to CARR. Targeting everyday civilian infrastructure in Ukraine-supporting European states aligns with Russian hybrid disruption doctrine. Hacktivist claims are frequently opportunistic and can overstate access. |
 | **Cluster 2: Iran-Linked Cyber Actors** | **Unnamed Iran-Nexus Actors** | U.S. Military Base Commissaries (~6 bases, late August 2026) | **Nextgov/FCW (Report #7)** and **SentinelLABS (Report #8)** report that U.S. Cyber Command and DoD law enforcement suspect Iran-linked hackers in late-August 2026 freezer disruptions at six U.S. military commissaries, paralleling Iranian targeting of water-treatment OT. French authorities are cooperating with U.S. investigators, though no direct link to the European retail waves is confirmed. |
 | **Cluster 3: Opportunistic / Copycat / Multi-Actor Convergence** | **Unidentified Refrigeration Controller Attackers** | Global internet-exposed Danfoss, Copeland & Dixell panels | **Censys (Reports #5, #6)**, **The Record (Report #4)**, and **BlackFog (Report #11)** note that because thousands of legacy controllers sit exposed online with default credentials or public CVEs—and AI tools can weaponize firmware in under 30 minutes (**Claroty Report #9**)—multiple independent actors or copycats may be exploiting the same weak attack surface simultaneously. |
 
@@ -154,7 +178,11 @@ Across all 11 analyzed reports, **no threat actor has publicly claimed responsib
 ### 3.2 Diverging Perspectives & Nuances
 
 - **Exploited CVEs vs. Weak Passwords:** Early technical commentary pointed to Claroty Team82's August 2026 disclosure of Danfoss AK-SM 800A vulnerabilities (`CVE-2025-41450`, `CVE-2025-41451`, `CVE-2025-41452`). However, **SentinelLABS (Report #8)** highlights that ANSSI Director Vincent Strubel attributed the French compromises primarily to **exposed administration interfaces combined with weak or default passwords** rather than zero-day or complex exploit chains. Conversely, **Censys (Reports #5, #6)** notes that **63.5% of exposed French Danfoss hosts** on October 11 were running firmware below v4.2, leaving them simultaneously vulnerable to the trivial date-based `CVE-2025-41450` authentication bypass.
-- **Direct Internet Exposure vs. Third-Party Contractor Pivot:** While **Censys**, **CERT-FR**, and **Copeland** focus on controllers exposed directly via port forwarding, DMZ placement, or public IPv4 addresses, **SentinelLABS (Report #8)** and **CSIRT Italia (Report #3)** surface a second critical vector: **shared third-party maintenance providers**. Operators in **Germany and Portugal** reported that affected refrigeration systems were managed by external contractors with remote access across multiple retail chains, raising the possibility of supply-chain/contractor-gateway compromise alongside direct Shodan/Censys scanning.
+- **Direct Internet Exposure vs. Third-Party Contractor Pivot:** While **Censys**, **CERT-FR**, and **Copeland** focus on controllers exposed directly via port forwarding, DMZ placement, or public IPv4 addresses, **SentinelLABS (Report #8)** and **CSIRT Italia (Report #3)** surface a second critical vector: **shared third-party maintenance providers**. Operators in **Germany and Portugal** reported that affected refrigeration systems were managed by external contractors with remote access across multiple retail chains, raising the possibility of supply-chain/contractor-gateway compromise alongside direct Shodan/Censys scanning. 🆕 **Palo Alto Networks (Report #14)** adds that one victim indicated access originated via a refrigeration equipment supplier, but provides no technical evidence; no common compromised provider has been established.
+- 🆕 **Which vendor family is the larger remaining exposure?** Earlier reports centered on Danfoss StoreView. Censys' 2026-11-07 sitrep (Report #12) shows that after the 53% drop, **Copeland/Dixell XWEB (2,420 hosts) outnumbers Danfoss StoreView (708 hosts) roughly 3:1**, and that XWEB exposure stayed flat through October and only fell after November 2. XWEB EVO is end-of-service with no patch path, so residual risk is concentrated in XWEB and legacy AK-SC units rather than in patchable AK-SM firmware.
+- 🆕 **Exposure decline ≠ remediation:** Censys notes the first (France, Oct 13–15) and second (Nov 2 onward, ~30% across 32–36 countries) declines align with attacks and alerts, but devices may have been firewalled, powered down, or readdressed while still vulnerable. Censys' Oct-11 global figure for Danfoss StoreView (3,004) differs slightly from the 2,991 derived from the earlier Censys reports (#5/#6) because of differing measurement windows and host de-duplication; both are cited as published.
+- 🆕 **Attribution confidence:** The Telegram claim by NoName057(16)/Z-Pentest (Report #13) coexists with SentinelLABS' caution that public descriptions of CARR, Z-Pentest, and NoName057(16) are inconsistent (a multinational advisory describes Z-Pentest as a separate group; a DOJ announcement describes CARR as also known as Z-Pentest) and that similar outcomes do not prove a single campaign. Aviatrix (Report #15) labels Wave 2 a "hacktivist campaign" without naming an actor or providing evidence.
+- 🆕 **Vulnerability chain vs. default credentials (Wave 2):** Aviatrix (#15) states no novel software vulnerability was needed and cites weak/default credentials on exposed Danfoss and Copeland/Dixell interfaces, which matches ANSSI's French assessment and Lupovis' observed default-credential spraying (#11). Censys (#12) and Claroty (#9/#10) still regard `CVE-2025-41450` + `CVE-2025-41451` as a plausible path. No source has confirmed the actual Wave 2 entry method; the credential-abuse hypothesis currently has the most supporting statements.
 
 ---
 
@@ -217,6 +245,29 @@ Censys researchers tracked global internet exposure of `Danfoss StoreView` and `
 
 *Note on Global Firmware Distribution:* Across all exposed controllers globally in October 2026, the most common versions were legacy **v3.3.0 (560 hosts)**, patched **v4.3.1 (511 hosts)**, and legacy **v3.2.6 (437 hosts)**, alongside obsolete 2020–2021 `SMG09` builds and versions `3.0.12`, `3.1.11`, `4.0.14`, and `4.1.4`—even though current Danfoss firmware was **v5.3.2**.
 
+#### 🆕 Combined Exposure Trend — Danfoss StoreView + Copeland/Dixell XWEB (Censys sitrep, Report #12)
+
+| Metric | Oct 9 | Nov 5 | Change |
+|---|---|---|---|
+| **Total exposed hosts (both families)** | 6,695 | 3,124 | **−53%** |
+| **Danfoss StoreView** | 3,004 | 708 | **−76%** |
+| **Copeland/Dixell XWEB** | 3,708 | 2,420 | **−35%** |
+| **France — Danfoss StoreView** | 1,841 (Oct 13) → 497 (Oct 15) | 209 | −89% from peak |
+
+- **Phase 1 (Oct 11–15):** concentrated in France. **Phase 2 (from Nov 2):** broader — Danfoss ≈ −30% across 32 countries, Copeland ≈ −29% across 36 countries.
+- **Copeland/Dixell XWEB geography:** Italy led with **366** hosts, Greece **209**, with a long tail of **708** hosts across other European countries.
+
+#### 🆕 Global Exposure of CERT-FR-Named Vendors (Unit 42 Cortex Xpanse, Report #13)
+
+| Country | Exposed devices | | Country | Exposed devices |
+|---|---|---|---|---|
+| United States | 740 | | France | 234 |
+| China | 625 | | Spain | 220 |
+| Italy | 370 | | Greece | 177 |
+| Germany | 262 | | Turkey / Brazil | 153 / 137 |
+
+Total **>5,000** exposed devices (exposure ≠ vulnerability/compromise). France fell from **1,853** (Oct 1–15) to **558** (Oct 16–31) to **316** (Nov 1–6). Palo Alto Networks (Report #14) separately cites **>4,500** related management interfaces still reachable over a day after the French attack. Counts differ across vendors because of different fingerprints, vendor scopes, and measurement dates.
+
 ---
 
 ## 5. Detection Opportunities & Hardening Guidance
@@ -253,6 +304,11 @@ Because attackers primarily abuse legitimate supervisory functions, **CSIRT Ital
 3. **90-Day Cross-Layer Log Correlation (CSIRT-ITA Guidance):**
    - Preserve and correlate up to **90 days** of controller, SCADA/HMI, VPN, firewall, NAT, and remote-support logs prior to performing factory resets.
    - Audit third-party HVAC/R maintenance accounts, shared contractor VPN tunnels, and always-on store workstations running remote-support tools (**AnyDesk**, **TeamViewer**).
+   - 🆕 Alert on access to refrigeration/BMS interfaces from supplier, contractor, or unfamiliar remote-management networks and outside approved service windows (Palo Alto Networks, Report #14); require supplier access to be time-boxed, logged, and revoked after each job.
+4. 🆕 **OT Protocol & Process Telemetry Correlation (Palo Alto Networks, Report #14):**
+   - Baseline legitimate controller communications and alert on abnormal **BACnet, Modbus, or EtherNet/IP** commands, newly exposed management ports, and lateral traffic between process zones that do not normally interact.
+   - Correlate network events with physical telemetry (temperature trend, defrost-cycle duration, command timing, controller state) so malicious changes are detected before spoilage or fire. Use virtual patching / inline exploit prevention for unsupported controllers while replacement is planned.
+   - Note: this guidance is vendor-authored; product-specific claims should be validated independently.
 
 ### 5.4 Remediation, Recovery & Hardening Playbook
 
@@ -268,7 +324,7 @@ Because attackers primarily abuse legitimate supervisory functions, **CSIRT Ital
 
 ## 6. Conclusion
 
-The October–November 2026 cyberattacks against European supermarket refrigeration controllers and cold-chain facilities represent a watershed moment for Operational Technology security in the retail and food-distribution sectors. Across more than **800 impacted locations in at least 10 European countries** (plus six U.S. military commissaries), adversaries demonstrated that catastrophic physical and financial disruption—spoiling millions of euros in perishable food and triggering store fires—can be achieved overnight without deploying a single line of custom malware.
+The October–November 2026 cyberattacks against European supermarket refrigeration controllers and cold-chain facilities represent a watershed moment for Operational Technology security in the retail and food-distribution sectors. Across more than **800 impacted locations in at least 10 European countries** (plus six U.S. military commissaries and, per French authorities, some medical facilities), adversaries demonstrated that catastrophic physical and financial disruption—spoiling millions of euros in perishable food and triggering store fires—can be achieved overnight without deploying a single line of custom malware.
 
 The convergence of thousands of internet-exposed supervisory interfaces (`Danfoss StoreView`, `Copeland/Dixell XWEB`), widespread End-of-Life hardware lacking security updates until the **EU Cyber Resilience Act (CRA)** takes full effect in **December 2027**, unchanged factory credentials (`Admin`/`Admin`), shared third-party maintenance pathways, and AI coding agents capable of turning public firmware into working root exploits in **28 minutes for $6** has permanently eliminated obscurity as a defense. Food distribution, cold-chain logistics, and retail operators must treat refrigeration and BMS controllers as critical infrastructure: immediately severing direct internet exposure, enforcing strict IT/OT VLAN segmentation and MFA-backed contractor access, upgrading Danfoss firmware to `R4.3.1+` (`5.3.2`), and accelerating the retirement of unsupported legacy controllers.
 
@@ -276,7 +332,7 @@ The convergence of thousands of internet-exposed supervisory interfaces (`Danfos
 
 ## 7. Indicators of Compromise & Exposure (IoC List)
 
-Because the attacks leveraged built-in supervisory management functions over exposed interfaces rather than deploying persistent malware payloads, no attacker C2 IP addresses or malware hashes have been publicly released. Defenders should hunt using the following **application-level exploit artifacts, exposure fingerprints, reference hashes, and behavioral IoCs** consolidated from all 11 reports.
+Because the attacks leveraged built-in supervisory management functions over exposed interfaces rather than deploying persistent malware payloads, no attacker C2 IP addresses or malware hashes have been publicly released. Defenders should hunt using the following **application-level exploit artifacts, exposure fingerprints, reference hashes, and behavioral IoCs** consolidated from all 15 reports.
 
 ### 7.1 Application & Protocol Exploit Artifacts (Danfoss & Copeland/Dixell)
 
@@ -310,6 +366,9 @@ Because the attacks leveraged built-in supervisory management functions over exp
 | **Pre-Attack Scanning** | Credential-spraying (factory defaults) and component enumeration against Danfoss sensors (observed by Lupovis Oct 20–30, peaking **Oct 26, 2026**) | MEDIUM |
 | **Administrator Lockout** | Legitimate store/maintenance administrators unable to log in; unexpected changes to `Admin` password | HIGH |
 | **Alarm Suppression** | Missing, disabled, or reassigned alarm categories; altered SMTP/SMS recipients or relay activation rules | HIGH |
+| 🆕 **Supplier / Third-Party Access** | Logins to refrigeration or BMS interfaces from supplier, contractor, or unfamiliar remote-management networks, or outside approved service windows | MEDIUM |
+| 🆕 **OT Protocol Anomalies** | Abnormal BACnet / Modbus / EtherNet/IP commands, newly exposed management ports, unexplained controller reboots or lockouts | MEDIUM |
+| 🆕 **Default / Shared Credential Logins** | Successful logins to Danfoss or Copeland/Dixell interfaces with default or shared credentials; remote connections from unknown external addresses or unusual geographies; loss of expected telemetry across multiple controllers (Aviatrix, Report #15) | MEDIUM |
 | **Network Config Tampering** | Unauthorized modifications to controller gateway, DNS, NTP, or mail-server settings; unapproved NAT/DMZ rules | HIGH |
 
 ### 7.4 Vulnerability & Official Advisory Identifiers
@@ -320,6 +379,7 @@ Because the attacks leveraged built-in supervisory management functions over exp
 | **CVE-2025-41451** | Danfoss / Claroty Team82 | 2025-08-22 / 2026-08-09 | Danfoss AK-SM 8xxA SMTP OS Command Injection (`< 4.3.1`) |
 | **CVE-2025-41452** | Danfoss / Claroty Team82 | 2025-08-22 / 2026-08-09 | Danfoss AK-SM 8xxA Nginx Config Injection / DoS (`< 4.3.1`) |
 | **CERTFR-2026-ALE-012** | CERT-FR / ANSSI (France) | 2026-10-12 (rev. 2026-10-16) | Security Incident Targeting Remote Controllers of Refrigeration Facilities |
+| 🆕 **Claim (unverified)** | NoName057(16) / Z-Pentest (Telegram) | 2026-11-03 | Claimed responsibility for the European refrigeration attacks (per Unit 42, Report #13); no technical evidence published |
 | **BL01/261013/CSIRT-ITA** | CSIRT Italia / ACN (Italy) | 2026-10-13 (rev. 2026-11-03) | Urgent Verification and Mitigation Measures for Food Distribution & Cold Chain |
 | **Copeland XWEB Bulletin** | Copeland Controls / Dixell France | 2026-10-14 | Security Advisory Regarding XWEB EVO / PRO Monitoring Systems |
 
@@ -327,7 +387,7 @@ Because the attacks leveraged built-in supervisory management functions over exp
 
 ## 8. MITRE ATT&CK Techniques (Enterprise & ICS Matrices)
 
-The following table consolidates all **MITRE ATT&CK Enterprise** and **MITRE ATT&CK for ICS** techniques mapped across the 11 TI Mindmap HUB reports.
+The following table consolidates all **MITRE ATT&CK Enterprise** and **MITRE ATT&CK for ICS** techniques mapped across the 15 TI Mindmap HUB reports.
 
 ### 8.1 MITRE ATT&CK for ICS Techniques
 
@@ -361,16 +421,19 @@ The following table consolidates all **MITRE ATT&CK Enterprise** and **MITRE ATT
 | **T1596.005** | Search Open Technical Databases: Scan Databases | Reconnaissance | Querying Shodan and Censys (`Danfoss StoreView`) to locate thousands of publicly reachable refrigeration controllers worldwide. |
 | **T1190** | Exploit Public-Facing Application | Initial Access | Exploiting `CVE-2025-41450` (`xml.cgi` date-based authentication bypass) on internet-facing Danfoss AK-SM 800A controllers. |
 | **T1133** | External Remote Services | Initial Access | Accessing exposed web management consoles, SSH interfaces, or contractor remote-maintenance gateways. |
+| 🆕 **T1199** | Trusted Relationship | Initial Access | One victim reported that attackers reached its stores through a refrigeration equipment supplier (Palo Alto Networks, Report #14); unconfirmed technically. |
 | **T1078** | Valid Accounts | Initial Access | Authenticating via weak passwords (assessed by ANSSI in France), default credentials, or predictable daily authentication codes. |
+| 🆕 **T1078.001** | Valid Accounts: Default Accounts | Initial Access | Access to internet-exposed Danfoss and Copeland/Dixell controllers using weak or default credentials (Aviatrix, Report #15; consistent with Lupovis observations in #11). |
 | **T1059 / T1059.004** | Command and Scripting Interpreter: Unix Shell | Execution | Injecting OS shell commands via unsanitized SMTP password field (item `0x1be1`, `CVE-2025-41451`) for underlying OS execution. |
 | **T1068** | Exploitation for Privilege Escalation | Privilege Escalation | Chaining `CVE-2025-41450` authentication bypass with `CVE-2025-41451` command injection to achieve root-level execution (reproduced in 28 min with AI). |
 | **T1136.001** | Create Account: Local Account | Persistence | Creating unauthorized local user accounts or administrative profiles on compromised XWEB or AK-SM controllers to maintain access. |
 | **T1531** | Account Access Removal | Impact | Changing the administrator password on compromised XWEB EVO / Danfoss controllers to lock out legitimate administrators. |
 | **T1565.002** | Data Manipulation: Transmitted Data Manipulation | Impact | Uploading malicious `headers.conf` directives via `action="load_nginx_headers"` (`CVE-2025-41452`) to hijack Nginx request routing. |
+| 🆕 **T1565.001** | Data Manipulation: Stored Data Manipulation | Impact | Changing stored refrigeration setpoints, reportedly up to 50°C, at retail and healthcare-related facilities (Aviatrix, Report #15). |
 | **T1499.004** | Endpoint Denial of Service: Application or System Exploitation | Impact | Triggering unhandled exceptions in `sm_app` via crafted Nginx routes (`CVE-2025-41452`) to repeatedly crash the web management interface. |
 | **T1498** | Network Denial of Service | Impact | Associated DDoS operations conducted by suspected Russian-aligned hacktivist collectives such as NoName057(16). |
 
 ---
 
 *Report generated by TI Mindmap HUB — Cross-source Threat Intelligence Analysis*  
-*Analysis date: 2026-11-04 | Sources analyzed: 11 | Classification: TLP:WHITE*
+*Analysis date: 2026-11-09 (updated; originally 2026-11-04) | Sources analyzed: 15 | Classification: TLP:WHITE*
